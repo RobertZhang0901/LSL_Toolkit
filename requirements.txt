@@ -1,0 +1,21 @@
+# LSL Marker Toolkit - A tool for sending Lab Streaming Layer (LSL) markers
+# Copyright (C) 2026 LSL Toolkit Team
+#
+# This program is free software: you can redistribute it and/or modify
+# it under the terms of the GNU General Public License as published by
+# the Free Software Foundation, either version 3 of the License, or
+# (at your option) any later version.
+#
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+# GNU General Public License for more details.
+#
+# You should have received a copy of the GNU General Public License
+# along with this program.  If not, see <https://www.gnu.org/licenses/>.
+# 
+# Additional Terms per Section 7 of GPL Version 3:
+# Any modified version of this software must comply with the additional terms
+# listed in the original LICENSE file in this repository.
+#
+pylsl>=1.10.0
